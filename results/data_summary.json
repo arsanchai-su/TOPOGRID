@@ -1,0 +1,76 @@
+{
+ "n_bus": 23,
+ "n_branch": 34,
+ "n_lines_circuits": 34,
+ "gen_buses": [
+  101,
+  102,
+  206,
+  211,
+  3011,
+  3018
+ ],
+ "channels": 91,
+ "samples": 960,
+ "fs": 240,
+ "n_events": 546,
+ "counts": {
+  "gen_trip": 182,
+  "branch_trip": 101,
+  "branch_fault": 92,
+  "bus_trip": 86,
+  "bus_fault": 85
+ },
+ "days": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "per_day": {
+  "1": 143,
+  "2": 142,
+  "3": 142,
+  "4": 119
+ },
+ "mask12": [
+  101,
+  102,
+  153,
+  202,
+  203,
+  204,
+  205,
+  206,
+  3001,
+  3003,
+  3008,
+  3011
+ ],
+ "mask8": [
+  101,
+  102,
+  151,
+  201,
+  204,
+  206,
+  211,
+  3002
+ ],
+ "onset_mean": 0.4254199633699634,
+ "onset_max": 0.7958,
+ "obs12": {
+  "observed": 12,
+  "adjacent": 9,
+  "far": 2,
+  "branches": 25,
+  "events_unobserved": 0.4432234432234432
+ },
+ "obs8": {
+  "observed": 8,
+  "adjacent": 5,
+  "far": 10,
+  "branches": 12,
+  "events_unobserved": 0.5439560439560439
+ }
+}

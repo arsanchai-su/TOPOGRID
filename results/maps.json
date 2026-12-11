@@ -1,0 +1,25 @@
+{
+ "picks": [
+  {
+   "event": 10,
+   "type": "bus_fault",
+   "bus": 3003,
+   "p_true": 0.8698587417602539,
+   "observed": false
+  },
+  {
+   "event": 4,
+   "type": "branch_trip",
+   "bus": 202,
+   "p_true": 0.9813153147697449,
+   "observed": false
+  },
+  {
+   "event": 7,
+   "type": "gen_trip",
+   "bus": 3011,
+   "p_true": 0.9807153940200806,
+   "observed": false
+  }
+ ]
+}
